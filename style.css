@@ -1,0 +1,48 @@
+/* 1. Universal Selector */
+
+* {
+  box-sizing: border-box;
+}
+
+/* 2. Element Selector */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+/* 4. Class Selector */
+
+.course {
+  background-color: white;
+  border: 1px solid gray;
+  margin: 15px;
+  padding: 15px;
+}
+
+/* 5. ID Selector */
+
+#courses {
+  background-color: #e6f2ff;
+  padding: 20px;
+}
+
+/* 6. Descendant Selector */
+
+nav a {
+  color: blue;
+  text-decoration: none;
+  margin: 10px;
+}
+
+/* Additional Element Selectors */
+
+h1,
+h2 {
+  color: darkblue;
+}
+
+p {
+  line-height: 1.6;
+}
